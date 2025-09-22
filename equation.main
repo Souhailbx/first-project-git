@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+int main()
+{
+float A,B,C ,CA ,X1,X2,X;
+printf("veuillez saisire le premier nombre de l'equation (ax):");
+scanf("%f",&A);
+printf("veuillez saisire le deuxiem nombre de l'equation (by):");
+scanf("%f",&B);
+printf("veuillez saisire le premier nombre de l'equation (z):");
+scanf("%f",&C);
+CA =(B*B)-(4*A*C);
+if (CA>0) {
+        X1= (sqrt(CA)-B)/2*A;
+        X2= (sqrt(CA)+B)/2*A;
+    printf("le premier solution est %.2f\n",X1);
+    printf("la deuxiem solution est %.2f\n",X2);
+}
+else if (CA==0) {
+    X=(-B)/2*A;
+    printf("la solution de l'equation est :%f.2\n",X);
+}
+else if (CA<0){
+    printf("cette equation nadmet pas une solution ");
+}
+    return 0;
+}
